@@ -1,0 +1,13 @@
+import{t as e}from"./rolldown-runtime-P3Pd_6ND.js";import{Oo as t,ko as n,w as r}from"./index-BmkaQ2w1.js";var i=e({leerBild:()=>d}),a=`<svg viewBox="0 0 190 112" aria-hidden="true">
+<ellipse class="lb-schatten" cx="92" cy="101" rx="64" ry="7"/>
+<g class="lb-koerper">
+<ellipse class="lb-d lb-u" cx="58" cy="88" rx="12" ry="10"/><ellipse class="lb-d lb-u" cx="124" cy="88" rx="12" ry="10"/>
+<path class="lb-d lb-u" d="M34 76l-14 5 14 5z"/>
+<g class="lb-kopf"><rect class="lb-h lb-u" x="124" y="56" width="26" height="16" rx="8"/><circle class="lb-h lb-u" cx="154" cy="58" r="16"/><g class="lb-augen"><circle class="lb-auge" cx="159" cy="53" r="2.8"/></g><path class="lb-mund" d="M155 63q4 3 8 0"/><circle class="lb-wange" cx="164" cy="61" r="2.6"/></g>
+<path class="lb-h lb-u" d="M34 78C34 42 58 22 92 22s58 20 58 56z"/>
+<path class="lb-d lb-m" d="M80 40l12-7 12 7v13l-12 7-12-7zM54 58l10-6 10 6v11l-10 6-10-6zM110 58l10-6 10 6v11l-10 6-10-6z"/>
+<rect class="lb-band lb-u" x="28" y="72" width="128" height="13" rx="6.5"/>
+</g></svg>`,o=`<svg viewBox="0 0 190 112" aria-hidden="true">
+<circle class="lb-linie" cx="95" cy="54" r="40" pathLength="1"/><ellipse class="lb-linie" cx="95" cy="54" rx="40" ry="10" pathLength="1"/>
+<ellipse class="lb-linie" cx="95" cy="54" rx="28" ry="40" pathLength="1"/><ellipse class="lb-linie lb-gold" cx="95" cy="54" rx="12" ry="40" pathLength="1"/>
+<path class="lb-linie" d="M71 104h48" pathLength="1"/></svg>`,s=()=>document.documentElement.dataset.stil===`business`,c=0;function l(e){s()?e.querySelectorAll(`.lb-linie`).forEach((e,t)=>r(e,[{strokeDashoffset:1},{strokeDashoffset:0}],480,{delay:t*90,easing:`ease-out`})):(r(e.querySelector(`.lb-kopf`),[{translate:`-30px 0`},{translate:`0 0`}],450,{delay:220}),r(e.querySelector(`.lb-augen`),[{scale:`1 1`},{scale:`1 .1`,offset:.5},{scale:`1 1`}],220,{delay:900,easing:`ease-in-out`,fill:`none`}))}function u(e){if(s()){l(e);return}let t={easing:`ease-out`,fill:`none`};r(e.querySelector(`.lb-koerper`),[{translate:`0 0`},{translate:`0 -14px`,offset:.4},{translate:`0 0`}],480,t),r(e.querySelector(`.lb-schatten`),[{scale:`1`},{scale:`.7`,offset:.4},{scale:`1`}],480,t),r(e.querySelector(`.lb-kopf`),[{rotate:`0deg`},{rotate:`-10deg`,offset:.5},{rotate:`0deg`}],480,t)}function d(){let e=n(`span`,{class:`leer-bild`,"aria-hidden":`true`,onclick:()=>u(e)},t(s()?o:a));return typeof requestAnimationFrame==`function`&&requestAnimationFrame(()=>{!e.isConnected||!e.offsetWidth||Date.now()-c<3e4||(c=Date.now(),l(e))}),e}export{i as n,d as t};
